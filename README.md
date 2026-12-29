@@ -1,2 +1,2 @@
 # Financial-Dashboard-PowerBI
-Financial Dashboard project created using Microsoft Power BI
+[Financial Dashboard](<Screenshot 2026-11-29 120242.png>)
